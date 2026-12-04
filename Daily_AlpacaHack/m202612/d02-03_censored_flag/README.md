@@ -55,6 +55,7 @@ Welcome to the Daily AlpacaHack!
 The flag format is, in principle, `Alpaca{sample}`.
 We hope you enjoy it.
 ```
+※ in principle = 原則として
 
 ## 概要
 
